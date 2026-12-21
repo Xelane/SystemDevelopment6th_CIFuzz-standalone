@@ -35,3 +35,4 @@ Try editing the configuration to enable fuzzing for other files.
 - `fuzz/fuzz_string_calculator.py`
 - `fuzz/repro_coverage.py`
 - `src/calculator/string_calculator.py`
+
